@@ -8,7 +8,7 @@ These case-sensitive changes should be run (with care!) on theme or plugin code 
 
 In theory these changes should be completely internal to the plugin. However, do have a look if you've done extensive customisation.
 
-### Admin CSS changes
-* `.slt-cf-` prefix changed to `.pdcf-`
-* `.slt-fs-` prefix changed to `.pdcf-fs-`
-* `.slt-cf` class changed to `.pdcf-field`
+* `SLT_CF_TEXT_DOMAIN` >> `$this->get_plugin_name()`
+* `.slt-cf-` >> `.pdcf-`
+* `.slt-fs-` >> `.pdcf-fs-`
+* `.slt-cf` >> `.pdcf-field`

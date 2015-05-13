@@ -2,7 +2,7 @@
 
 These case-sensitive changes should be run (with care!) on theme or plugin code which relies on Developer's Custom Fields:
 
-* `SLT_CF_` > `PDCF_` (constants should be in `wp-config.php`
+* `SLT_CF_` >> `PDCF_` (constants should be in `wp-config.php`)
 
 ## Internal changes
 

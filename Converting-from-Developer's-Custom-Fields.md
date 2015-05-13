@@ -1,3 +1,9 @@
+## Find / replace changes
+
+These case-sensitive changes should be run (with care!) on theme or plugin code which relies on Developer's Custom Fields:
+
+* `SLT_CF_` > `PDCF_`
+
 ## Internal changes
 
 In theory these changes should be completely internal to the plugin. However, do have a look if you've done extensive customisation.

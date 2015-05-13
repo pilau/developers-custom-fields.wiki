@@ -16,6 +16,7 @@ In theory these changes should be completely internal to the plugin.
 | `SLT_CF_VERSION` | `$this->get_version()` |
 | `SLT_CF_NO_OPTIONS` | _no longer needed_ |
 | `SLT_CF_REQUEST_PROTOCOL` | _no longer needed_ |
+| `SLT_CF_PRIMARY_FILE_PATH` | `PDCF_PRIMARY_FILE_PATH` |
 | `.slt-cf-` | `.pdcf-` |
 | `.slt-fs-` | `.pdcf-fs-` |
 | `.slt-cf` | `.pdcf-field` |

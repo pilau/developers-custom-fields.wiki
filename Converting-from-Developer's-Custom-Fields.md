@@ -5,6 +5,7 @@ These case-sensitive changes should be run (with care!) on theme or plugin code 
 | Find | Replace |
 |-----|-----|
 | `SLT_CF_` | `PDCF_` (constants should be in `wp-config.php`) |
+| `slt_cf_register_box` | `Pilau_DCF::register_box( $box )` |
 
 ## Internal changes
 
